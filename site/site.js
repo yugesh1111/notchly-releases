@@ -10,6 +10,21 @@ document.querySelectorAll("[data-buy]").forEach(a => { a.href = SITE.CHECKOUT; }
 document.querySelectorAll("[data-portal]").forEach(a => { a.href = SITE.PORTAL; a.target = "_blank"; a.rel = "noopener"; });
 document.querySelectorAll("[data-contact]").forEach(a => { a.href = SITE.CONTACT; });
 
+// ---- Light / dark theme ----
+(function () {
+  const root = document.documentElement;
+  const btn = document.getElementById("theme-toggle");
+  const save = t => { try { localStorage.setItem("notchly-theme", t); } catch (e) {} };
+  if (!root.getAttribute("data-theme")) {
+    const sys = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+    root.setAttribute("data-theme", sys);
+  }
+  if (btn) btn.addEventListener("click", () => {
+    const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+    root.setAttribute("data-theme", next); save(next);
+  });
+})();
+
 const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const canHover = matchMedia("(hover: hover)").matches;
 const hint = document.querySelector(".hint");
@@ -17,6 +32,7 @@ if (hint && !canHover) hint.lastChild.textContent = " Try it: tap the notch at t
 
 // ---- The notch: hover to open on a Mac, tap on a phone, Esc to close ----
 const notch = document.getElementById("notch");
+if (notch) {
 let closeTimer;
 function setOpen(open) {
   notch.classList.toggle("open", open);
@@ -41,6 +57,7 @@ if (!reduced) {
     setOpen(true);
     closeTimer = setTimeout(() => { if (!notch.matches(":hover")) setOpen(false); }, 2600);
   }, 900);
+}
 }
 
 // ---- Feature tour ----
