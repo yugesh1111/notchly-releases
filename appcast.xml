@@ -3,6 +3,25 @@
     <channel>
         <title>Notchly</title>
         <item>
+            <title>1.0.7</title>
+            <pubDate>Sat, 28 Nov 2026 18:39:19 +0530</pubDate>
+            <sparkle:version>34</sparkle:version>
+            <sparkle:shortVersionString>1.0.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>Notchly 1.0.7</h2>
+<ul>
+<li>Groundwork for buying a license (one license per Mac).</li>
+<li>Small fixes.</li>
+</ul>
+]]></description>
+            <enclosure url="https://raw.githubusercontent.com/yugesh1111/notchly-releases/main/Notchly-1.0.7.dmg" length="4840191" type="application/octet-stream" sparkle:edSignature="tiwYCCjHcvq7BSwvQ3g+tJoM88qsouTAcVJlmBl6nD/I5K26zuBRlaYCOr7NtdEiXeutexjjT1WrvejPQsX0Bg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://raw.githubusercontent.com/yugesh1111/notchly-releases/main/Notchly34-32.delta" sparkle:deltaFrom="32" length="261074" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="t8U039FYFgSyVGSayt8VOSLmdOlLzb6JR7mzWLICAdZV8CXd/pB4xNrDVvNj407mdX+qhTsKT9fb5yemy45hAw=="/>
+                <enclosure url="https://raw.githubusercontent.com/yugesh1111/notchly-releases/main/Notchly34-31.delta" sparkle:deltaFrom="31" length="479798" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="EqXKZ17FNYY5HudxSjv96ETok7xoo7QcTs9X0tuekqYxm1orQCmBr5qKE/d4bWQCpuMnTgZXrNXMuEPnSGeBCQ=="/>
+                <enclosure url="https://raw.githubusercontent.com/yugesh1111/notchly-releases/main/Notchly34-29.delta" sparkle:deltaFrom="29" length="615138" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ihXn030PN3wXxxvoTndnWdfWtfD1qhPZmXOiGuOsM/zM9OIeaePfwEj5khXgQyqwopzk41QtGllAIvmJnxvXAQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.0.6</title>
             <pubDate>Sat, 28 Nov 2026 18:37:29 +0530</pubDate>
             <sparkle:version>32</sparkle:version>
@@ -40,24 +59,6 @@
             <sparkle:deltas>
                 <enclosure url="https://raw.githubusercontent.com/yugesh1111/notchly-releases/main/Notchly31-29.delta" sparkle:deltaFrom="29" length="525282" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ZsJ7YFKoGP7L5mhgp7A2iLa58GD5ypV+f41cGtwn5YEQTGqAU31PNYAJohb+D6QDWg5JL0efQa68nMwA7tBoCA=="/>
             </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.0.4</title>
-            <pubDate>Sat, 28 Nov 2026 18:12:05 +0530</pubDate>
-            <sparkle:version>29</sparkle:version>
-            <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>Notchly 1.0.4</h2>
-<ul>
-<li>Smoother notch: softer corners, springier animations, content that blurs into focus.</li>
-<li>Two-finger swipe down on the notch to open it, up to close.</li>
-<li>Pick your music app from a dropdown; YouTube Music opens in its own window.</li>
-<li>Bluetooth pop-up shows your actual device (headphones, speaker, keyboard…).</li>
-<li>One-time permissions setup with "Allow all".</li>
-<li>Updates now install themselves.</li>
-</ul>
-]]></description>
-            <enclosure url="https://raw.githubusercontent.com/yugesh1111/notchly-releases/main/Notchly-1.0.4.dmg" length="4722761" type="application/octet-stream" sparkle:edSignature="08uFlECgLMf8OMrt8eFkvPL03Dn4tDxXsz5oUzvQ9DN7oifxCTuZDoo+Qfxpyzlmtp2i6MiFqIhcFwdoVz9jDA=="/>
         </item>
     </channel>
 </rss>
