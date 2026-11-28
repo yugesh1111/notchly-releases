@@ -3,6 +3,25 @@
     <channel>
         <title>Notchly</title>
         <item>
+            <title>1.0.6</title>
+            <pubDate>Sat, 28 Nov 2026 18:37:29 +0530</pubDate>
+            <sparkle:version>32</sparkle:version>
+            <sparkle:shortVersionString>1.0.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>Notchly 1.0.6</h2>
+<ul>
+<li>Updates now install themselves quietly when the notch is closed. No more clicks.</li>
+<li>Security improvements for the video in the notch.</li>
+<li>Stronger license protection.</li>
+</ul>
+]]></description>
+            <enclosure url="https://raw.githubusercontent.com/yugesh1111/notchly-releases/main/Notchly-1.0.6.dmg" length="4845885" type="application/octet-stream" sparkle:edSignature="F6HXt24wYn00K6Hk6LZ/EXddC6lDconnReK/G/w/gtzkY5sidXIGWJzzre11asQuYQLFX6/52wvigjxRA+rMBA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://raw.githubusercontent.com/yugesh1111/notchly-releases/main/Notchly32-31.delta" sparkle:deltaFrom="31" length="483590" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="YfTmPQ17c4F0ElyKLFTKSl+QHlvk8I1YwEx3d8hLI1FRVGtT3f+yt4/l8aNEC+T97/bbr6VppAidbTkxK6NQAg=="/>
+                <enclosure url="https://raw.githubusercontent.com/yugesh1111/notchly-releases/main/Notchly32-29.delta" sparkle:deltaFrom="29" length="617726" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="1in1l0gGCq+eReKduCLl+zC3MDTbcFH6XSYgYTtQk7bhtVhlK/mjEcIsDrahc2dEj6uyxBVOXLT5m+Sb5EmvCQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.0.5</title>
             <pubDate>Sat, 28 Nov 2026 18:17:57 +0530</pubDate>
             <sparkle:version>31</sparkle:version>
